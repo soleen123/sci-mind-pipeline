@@ -1,7 +1,8 @@
 # Cortical morphometric similarity (MIND) after spinal cord injury
 
 Analysis code for *Cortical Structure Shows Widespread Elevation in Morphometric
-Similarity Early After Spinal Cord Injury* (Nouri et al., in preparation).
+Similarity Early After Spinal Cord Injury* 
+Authours:  Soleen R Nouri, Mackenzie Su, Oscar Ortiz1, Ryan WJ Loke, Kenneth Wong, Gergely David, Michèle Hubli, Patrick Freund, John LK Kramer, Paulina S Scheuren
 
 The pipeline:
 
