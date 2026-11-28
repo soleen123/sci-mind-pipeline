@@ -1,0 +1,5 @@
+subject,group,ses_prefix
+sub-CON0001,control,FU
+sub-SCI0001,SCI,FU
+sub-SCI0002,SCI,TU
+sub-SCI0003,SCI,TF

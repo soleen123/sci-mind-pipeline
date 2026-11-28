@@ -1,0 +1,32 @@
+# Local configuration
+config/config.R
+/config.R
+config/participants.csv
+
+# Data and results
+outputs/
+data/
+*.rds
+*.npz
+*.npy
+
+# R and Python files
+.venv/
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Figures
+*.png
+*.pdf
+*.svg
+*.tif
+*.tiff
+*.jpg
+
+# Spreadsheets
+*.xlsx
+*.xls

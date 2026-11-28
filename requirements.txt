@@ -1,0 +1,9 @@
+# Python packages for scripts/05_network_spin_test.py.
+# Exact versions used for the published results (Python 3.9.6), as recorded by
+# scripts/05 in spin_metadata.json.
+numpy==2.0.2
+scipy==1.13.1
+pandas==2.3.3
+nibabel==5.3.3
+scikit-learn==1.6.1
+neuromaps==0.0.7
