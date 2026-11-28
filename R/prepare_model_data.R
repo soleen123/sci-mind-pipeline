@@ -1,9 +1,8 @@
 # =============================================================================
 # Build the analysis table used by the mixed models.
 #
-# Used by scripts/03_mind_lmm_stats.R and by the figure scripts (not in this
-# repository), so the figures use exactly the same covariates as the
-# statistics.
+# Used by scripts/03_mind_lmm_stats.R to ensure consistent
+# covariate preparation across all parcel-wise analyses.
 #
 # Input
 #   nodal_csv : wholecortex_nodal_degree.csv from scripts/01 (one row per
