@@ -77,8 +77,6 @@ build_mind_matrix <- function(vertex_df, features, k = 1,
 
   # 1. Drop biologically impossible vertices (zero thickness, volume or area)
   #    BEFORE standardising, so they do not affect the mean and SD.
-  #    (A vertex with a missing value in one of these three is also dropped,
-  #    as dplyr::filter() did in the original script.)
   keep <- vertex_df$thickness != 0 & vertex_df$volume != 0 & vertex_df$area != 0
   keep[is.na(keep)] <- FALSE
   df <- as.data.frame(vertex_df[keep, , drop = FALSE])
