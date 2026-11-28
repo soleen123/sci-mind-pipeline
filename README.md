@@ -2,7 +2,8 @@
 
 Analysis code for *Cortical Structure Shows Widespread Elevation in Morphometric
 Similarity Early After Spinal Cord Injury* 
-Authours:  Soleen R Nouri, Mackenzie Su, Oscar Ortiz1, Ryan WJ Loke, Kenneth Wong, Gergely David, Michèle Hubli, Patrick Freund, John LK Kramer, Paulina S Scheuren
+
+Authors:  Soleen R Nouri, Mackenzie Su, Oscar Ortiz1, Ryan W.J Loke, Kenneth Wong, Gergely David, Michèle Hubli, Patrick Freund, John L.K Kramer, Paulina S Scheuren
 
 The pipeline:
 
