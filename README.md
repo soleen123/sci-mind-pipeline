@@ -122,7 +122,7 @@ Schaefer fsaverage annotations in its `label` folder) inside the longitudinal
 output folder, because `mri_surf2surf` looks for it there. It records the
 checksum of the annotation files it used.
 
-Results are written to `outputs/` (not shared). Each R script writes its R session
+Results are written to `outputs/` . Each R script writes its R session
 information there; step 5 writes `spin_metadata.json` (seed, package versions and
 input checksums) and saves the rotations it used.
 
@@ -136,7 +136,7 @@ comparison of the R MIND estimator with the reference Python implementation.
 * Participant data and results.
 * FreeSurfer longitudinal processing (`recon-all` cross-sectional, `-base`,
   `-long`), which was run with FreeSurfer's standard commands.
-* The figure scripts and the Table 1 script.
+* The figure scripts
 
 ## Software used for the published results
 
