@@ -114,7 +114,6 @@ Rscript scripts/01_compute_mind_wnd.R
 Rscript scripts/02_derive_euler_numbers.R
 Rscript scripts/03_mind_lmm_stats.R
 python  scripts/05_network_spin_test.py --fsaverage-dir $FREESURFER_HOME/subjects/fsaverage
-        # add --annot-dir if the Schaefer .annot files are not in fsaverage/label
 ```
 
 Step 0b needs FreeSurfer set up in the shell, and `fsaverage` (with the two
